@@ -1,0 +1,371 @@
+/* roboto-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 100;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-100.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 200;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-200.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-300.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-500.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-600.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-700.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-800.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-900.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/roboto-v51-latin/roboto-v51-latin-regular.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+* {
+  margin: 0; /* ← 0 auto emas, faqat 0 */
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto";
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  margin: 0 32px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto; /* ← 0 170px emas */
+  padding: 0 170px; /* ← padding ishlatiladi */
+}
+
+.header-div {
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  img {
+    margin: 0;
+  }
+
+  button {
+    padding: 12px 24px;
+    border-radius: 4px;
+    color: white;
+    background-color: #ff7500;
+    border-color: #ff7500;
+  }
+}
+
+/* Hero */
+.hero {
+  background-color: #252420;
+  padding: 60px 0;
+}
+
+.main-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h2 {
+  color: white;
+  font-size: clamp(24px, 4vw, 36px);
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  color: #ccc;
+  font-size: clamp(14px, 2vw, 16px);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.hero-btn {
+  background-color: #f4a01c;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.book-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.book-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Features */
+.features {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.icons-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.icons-div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.icons-div img {
+  width: 72px;
+  height: 72px;
+  background-color: #fde8cc;
+  border-radius: 50%;
+  padding: 16px;
+}
+
+.icons-div h4 {
+  font-size: clamp(16px, 2vw, 18px);
+  font-weight: 700;
+  color: #111;
+}
+
+.icons-div p {
+  font-size: clamp(13px, 1.8vw, 15px);
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Aksiya */
+.aksiya {
+  background-color: #1e1e1e;
+  padding: 60px 0;
+}
+
+.aksiya-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.aksiya-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.aksiya-content h2 {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  color: #fff;
+}
+
+.aksiya-content p {
+  font-size: clamp(13px, 1.8vw, 15px);
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.orange {
+  color: #f4a01c;
+  font-weight: 600;
+}
+
+.aksiya-btn {
+  background-color: #f4a01c;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.aksiya-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.aksiya-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+
+/* Katta ekran (1440px gacha) */
+@media (max-width: 1440px) {
+  .container {
+    padding: 0 80px;
+  }
+}
+
+/* Planshet (1024px gacha) */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  a {
+    margin: 0 16px;
+  }
+}
+
+/* Kichik planshet (768px gacha) */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  /* Nav */
+  .header-div {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  a {
+    margin: 0 10px;
+  }
+
+  /* Hero */
+  .main-div {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .book-img {
+    justify-content: center;
+  }
+
+  /* Icons */
+  .icons-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .icons-div {
+    max-width: 400px;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Aksiya */
+  .aksiya-div {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .aksiya-img {
+    justify-content: center;
+  }
+
+  .aksiya-btn {
+    margin: 0 auto;
+  }
+}
+
+/* Mobil (480px gacha) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  .header-div button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .aksiya {
+    padding: 40px 0;
+  }
+}
